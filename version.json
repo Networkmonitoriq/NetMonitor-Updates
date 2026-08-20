@@ -1,11 +1,11 @@
 {
-  "latest_version": "v3.0.0",
-  "download_url": "https://github.com/Networkmonitoriq/NetMonitor-Updates/releases/download/v3.0.0/NetMonitor_Setup_v3.0.0.exe",
-  "sha256": "ca35cafdf85317cf441b19ff1db7c074a91cb41f01a2e3b357790b7531dea2ce",
+  "latest_version": "v3.0.1",
+  "download_url": "https://github.com/Networkmonitoriq/NetMonitor-Updates/releases/download/v3.0.1/NetMonitor_Setup_v3.0.1.exe",
+  "sha256": "64a707086628438463c78572aa7cf040c29ab3c773c44b88cc6529a6c841c6f5",
   "mandatory": false,
   "changelog": {
-    "ar": "الإصدار v3.0.0: إدارة العملاء وربطها بالطلبات، مركز إشعارات جديد وسجل نشاطات، باركود وسيريل لكل صنف، بحث في المخزون والطلبات، نسخ احتياطي انتقائي، تصميم فاتورة قابل للتخصيص، خيار تثبيت الوكيل، وخيارات عند إلغاء التثبيت.",
-    "en": "v3.0.0: Customers linked to orders, a new Notifications center and activity log, per-item barcode/serial, search in inventory and orders, selective backup, customizable invoice design, optional agent install, and uninstall choices."
+    "ar": "الإصدار v3.0.1: إصلاح التحديث الصامت — يُغلق التطبيق ويُعاد فتحه تلقائياً بلا أي نافذة أو رسالة، وبلا تعليق على شاشة التثبيت.",
+    "en": "v3.0.1: Silent auto-update fixes — the app now closes and reopens automatically with no window, no prompts, and no hang on the install screen."
   },
-  "release_date": "2026-08-20"
+  "release_date": "2026-08-21"
 }
