@@ -1,11 +1,11 @@
 {
-  "latest_version": "v3.0.1",
-  "download_url": "https://github.com/Networkmonitoriq/NetMonitor-Updates/releases/download/v3.0.1/NetMonitor_Setup_v3.0.1.exe",
-  "sha256": "64a707086628438463c78572aa7cf040c29ab3c773c44b88cc6529a6c841c6f5",
+  "latest_version": "v3.2.0",
+  "download_url": "https://github.com/Networkmonitoriq/NetMonitor-Updates/releases/download/v3.2.0/NetMonitor_Setup_v3.2.0.exe",
+  "sha256": "d7cc42ca95bca8c1e05b7ce7f07becc1ed4acc0980d1f2236b705dc72f52e1e8",
   "mandatory": false,
   "changelog": {
-    "ar": "الإصدار v3.0.1: إصلاح التحديث الصامت — يُغلق التطبيق ويُعاد فتحه تلقائياً بلا أي نافذة أو رسالة، وبلا تعليق على شاشة التثبيت.",
-    "en": "v3.0.1: Silent auto-update fixes — the app now closes and reopens automatically with no window, no prompts, and no hang on the install screen."
+    "ar": "NetMonitor 3.2.0\n• تحديث تلقائي آمن: تظهر علامة تحديث للمسؤول، والتحديث موقّع ويُتحقق منه قبل تثبيته، ويُتراجع عنه تلقائياً إن فشل.\n• قاعدة بيانات مدمجة (SQLite) بدل PostgreSQL، وتُنقل البيانات القديمة إليها تلقائياً عند أول تشغيل، مع نسخ احتياطي مجدول.\n• محرك شبكة جديد أسرع لفحص ping وARP والمنافذ وسجلات syslog والتقاط الحزم.\n• صفحات جديدة في قسم الشبكة: حالة الشبكة، وأدوات الشبكة، وأدوات الكاميرات، والأجهزة المكتشفة، ومنافذ الأجهزة، وتغييرات إعدادات الراوتر، ومحاولات الدخول، والثغرات المعروفة.\n• تنبيهات جديدة: جهاز جديد على الشبكة، وعنوان IP مكرر، ومنفذ جديد مفتوح، وتغيّر إعدادات الراوتر، ومحاولات دخول متكررة، وثغرات RouterOS.\n• تصميم جديد لخريطة المناطق وصفحتي الحواسيب وMikroTik، وفتح WinBox بنقرة.\n• أدوار وصلاحيات للحسابات، وحماية أقوى: قفل بعد المحاولات الفاشلة، وسياسة لكلمات المرور، وإنهاء الجلسات.\n• إعدادات أوضح للمراقبة والتنبيهات والنسخ الاحتياطي، وسجل تدقيق مقروء.\n• القيم التي لم تُقَس لا تظهر صفراً بعد الآن.",
+    "en": "NetMonitor 3.2.0\n• Safe automatic updates: admins see an update badge; each update is signed and verified before it installs, and rolls back by itself if it fails.\n• A built-in database (SQLite) replaces PostgreSQL; old data moves over automatically on first start, and backups can be scheduled.\n• A new, faster network engine for ping, ARP, port probes, syslog and packet capture.\n• New Network pages: network status, network tools, camera tools, discovered devices, device ports, router config changes, login attempts and known vulnerabilities.\n• New alerts: a new device on the LAN, a duplicate IP address, a newly opened port, a router config change, repeated login attempts and RouterOS vulnerabilities.\n• Redesigned zone map, Computers and MikroTik pages; WinBox opens with one click.\n• Account roles and permissions, and stronger security: lockout after failed sign-ins, a password policy and ending sessions.\n• Clearer settings for monitoring, alerts and backups, with a readable audit trail.\n• Values that were never measured no longer show as zero."
   },
-  "release_date": "2026-08-21"
+  "release_date": "2026-12-20"
 }
